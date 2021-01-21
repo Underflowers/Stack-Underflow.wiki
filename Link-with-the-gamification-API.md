@@ -1,0 +1,3 @@
+Our Stack-Underflow website is linked to the gamification API called "Underification". 
+
+Expliquà ici comment on fait pour discuter avec l'API de jeu quand on fait X ou Y actions etc.. Et peut être dire qu auparavent y a le script qui register a l API, ...
