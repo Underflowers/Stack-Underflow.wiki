@@ -9,5 +9,8 @@ We implemented all the features that has been asked for the project like :
 - Allow connected users to update their personal information on a profile page.
 - Give some statistics (number of registered users, number of questions, etc.) to the users.
 - Give a mechanism for efficiently navigating the large amount of information like a search question function.
+- Register to the gameification API, add some rules, rewards, ... via a script
+- Allow connected users to see it's own rewards (badges and scale points) on it's profile page.
+- Allow all users to see a leaderboard of each scale.
 
 We never had big problems and all works well.
