@@ -4,7 +4,7 @@ Our Stack-Underflow website is linked to the gamification API called "Underifica
 
 ## Main principle
 
-We "just" (understand with time and tears) use the openapi generator plugin for maven to generate an HTTP client from the Underification API specifications. These specs are retrieved from an URL, that's why the gamification engine have to be running at compile time, as said in the readme. Then we can use the generated sources to execute all the requests we need on the gamification API.
+We "just" (understand with time and tears) use the openapi generator plugin for maven to generate a HTTP client from the Underification API specifications. These specs are retrieved from an URL, that's why the gamification engine have to be running at compile time, as said in the readme. Then we can use the generated sources to execute all the requests we need on the gamification API.
 
 ## Registration
 
